@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-04T00:00:18.288538",
+  "scan_date": "2026-12-04T13:25:07.942392",
   "total_opportunities": 5,
   "opportunities": [
     {
@@ -12,7 +12,7 @@
         "source_signal": {
           "source": "Twitter",
           "text": "I'm losing 20% of my revenue to late invoices. Need a better system.",
-          "date": "2026-12-04T00:00:18.288362",
+          "date": "2026-12-04T13:25:07.942203",
           "author": "@freelance_dev",
           "query_matched": "freelance invoice late OR client hasn't paid"
         },
@@ -37,7 +37,7 @@
           "source_signal": {
             "source": "Twitter",
             "text": "I'm losing 20% of my revenue to late invoices. Need a better system.",
-            "date": "2026-12-04T00:00:18.288362",
+            "date": "2026-12-04T13:25:07.942203",
             "author": "@freelance_dev",
             "query_matched": "freelance invoice late OR client hasn't paid"
           },
@@ -45,7 +45,7 @@
           "frequency": 7
         }
       },
-      "timestamp": "2026-12-04T00:00:18.288468"
+      "timestamp": "2026-12-04T13:25:07.942318"
     },
     {
       "score": 0.3,
@@ -57,7 +57,7 @@
         "source_signal": {
           "source": "Twitter",
           "text": "Looking for a tool to track employee certifications. Excel is a nightmare.",
-          "date": "2026-12-04T00:00:18.288419",
+          "date": "2026-12-04T13:25:07.942266",
           "author": "@hr_manager",
           "query_matched": "freelance invoice late OR client hasn't paid"
         },
@@ -83,7 +83,7 @@
           "source_signal": {
             "source": "Twitter",
             "text": "Looking for a tool to track employee certifications. Excel is a nightmare.",
-            "date": "2026-12-04T00:00:18.288419",
+            "date": "2026-12-04T13:25:07.942266",
             "author": "@hr_manager",
             "query_matched": "freelance invoice late OR client hasn't paid"
           },
@@ -91,7 +91,7 @@
           "frequency": 4
         }
       },
-      "timestamp": "2026-12-04T00:00:18.288473"
+      "timestamp": "2026-12-04T13:25:07.942324"
     },
     {
       "score": 0.3,
@@ -103,7 +103,7 @@
         "source_signal": {
           "source": "Twitter",
           "text": "Google Reviews saved my plumbing business. Went from 10 to 100+ reviews in 3 months.",
-          "date": "2026-12-04T00:00:18.288420",
+          "date": "2026-12-04T13:25:07.942267",
           "author": "@plumber_bob",
           "query_matched": "freelance invoice late OR client hasn't paid"
         },
@@ -129,7 +129,7 @@
           "source_signal": {
             "source": "Twitter",
             "text": "Google Reviews saved my plumbing business. Went from 10 to 100+ reviews in 3 months.",
-            "date": "2026-12-04T00:00:18.288420",
+            "date": "2026-12-04T13:25:07.942267",
             "author": "@plumber_bob",
             "query_matched": "freelance invoice late OR client hasn't paid"
           },
@@ -137,7 +137,7 @@
           "frequency": 3
         }
       },
-      "timestamp": "2026-12-04T00:00:18.288478"
+      "timestamp": "2026-12-04T13:25:07.942329"
     },
     {
       "score": 0.3,
@@ -149,7 +149,7 @@
         "source_signal": {
           "source": "Product Hunt",
           "text": "Just launched: AI tool for automating customer support",
-          "date": "2026-12-04T00:00:18.288429",
+          "date": "2026-12-04T13:25:07.942277",
           "author": "@ph_maker",
           "query_matched": "new launch SaaS"
         },
@@ -174,14 +174,14 @@
           "source_signal": {
             "source": "Product Hunt",
             "text": "Just launched: AI tool for automating customer support",
-            "date": "2026-12-04T00:00:18.288429",
+            "date": "2026-12-04T13:25:07.942277",
             "author": "@ph_maker",
             "query_matched": "new launch SaaS"
           },
           "pain_level": "high"
         }
       },
-      "timestamp": "2026-12-04T00:00:18.288482"
+      "timestamp": "2026-12-04T13:25:07.942334"
     },
     {
       "score": 0.3,
@@ -193,7 +193,7 @@
         "source_signal": {
           "source": "Indie Hackers",
           "text": "How I recovered 30% of lost revenue with better dunning",
-          "date": "2026-12-04T00:00:18.288434",
+          "date": "2026-12-04T13:25:07.942281",
           "author": "@saas_jane",
           "query_matched": "revenue OR MRR OR launched"
         },
@@ -218,14 +218,14 @@
           "source_signal": {
             "source": "Indie Hackers",
             "text": "How I recovered 30% of lost revenue with better dunning",
-            "date": "2026-12-04T00:00:18.288434",
+            "date": "2026-12-04T13:25:07.942281",
             "author": "@saas_jane",
             "query_matched": "revenue OR MRR OR launched"
           },
           "pain_level": "medium"
         }
       },
-      "timestamp": "2026-12-04T00:00:18.288486"
+      "timestamp": "2026-12-04T13:25:07.942338"
     }
   ]
 }
